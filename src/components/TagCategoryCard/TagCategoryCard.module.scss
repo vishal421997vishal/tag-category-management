@@ -1,0 +1,56 @@
+.card {
+  background: var(--card);
+  padding: 14px;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(16,24,40,0.04);
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  transition: transform .16s ease, box-shadow .16s ease;
+  &:hover { transform: translateY(-4px); box-shadow: 0 10px 30px rgba(16,24,40,0.08); }
+}
+
+.titleRow {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.status {
+  background: #f1f5f9;
+  color: #0f172a;
+  padding: 4px 8px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+}
+
+.meta {
+  display:grid;
+  grid-template-columns: 1fr;
+  gap:6px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.actions {
+  display:flex;
+  gap:8px;
+  justify-content:flex-end;
+}
+
+.editBtn {
+  background: transparent;
+  border: 1px solid #e6eefc;
+  color: var(--accent);
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor:pointer;
+}
+.delBtn {
+  background: #fee2e2;
+  border: none;
+  color: #991b1b;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor:pointer;
+}
